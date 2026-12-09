@@ -67,5 +67,10 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
                 e.Handled = true;
             }
         }
+
+        private void textBoxStopStep_PMM_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -49,9 +49,9 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             groupBoxData_PMM.Controls.Add(labelStop_PMM);
             groupBoxData_PMM.Controls.Add(textBoxStopStep_PMM);
             groupBoxData_PMM.Location = new Point(10, 10);
-            groupBoxData_PMM.Margin = new Padding(2, 2, 2, 2);
+            groupBoxData_PMM.Margin = new Padding(2);
             groupBoxData_PMM.Name = "groupBoxData_PMM";
-            groupBoxData_PMM.Padding = new Padding(2, 2, 2, 2);
+            groupBoxData_PMM.Padding = new Padding(2);
             groupBoxData_PMM.Size = new Size(620, 72);
             groupBoxData_PMM.TabIndex = 0;
             groupBoxData_PMM.TabStop = false;
@@ -70,7 +70,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             // textBoxStartStep_PMM
             // 
             textBoxStartStep_PMM.Location = new Point(105, 34);
-            textBoxStartStep_PMM.Margin = new Padding(2, 2, 2, 2);
+            textBoxStartStep_PMM.Margin = new Padding(2);
             textBoxStartStep_PMM.Name = "textBoxStartStep_PMM";
             textBoxStartStep_PMM.Size = new Size(113, 27);
             textBoxStartStep_PMM.TabIndex = 1;
@@ -90,7 +90,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             // textBoxStopStep_PMM
             // 
             textBoxStopStep_PMM.Location = new Point(327, 34);
-            textBoxStopStep_PMM.Margin = new Padding(2, 2, 2, 2);
+            textBoxStopStep_PMM.Margin = new Padding(2);
             textBoxStopStep_PMM.Name = "textBoxStopStep_PMM";
             textBoxStopStep_PMM.Size = new Size(113, 27);
             textBoxStopStep_PMM.TabIndex = 3;
@@ -101,7 +101,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             // 
             textBoxTask_PMM.BorderStyle = BorderStyle.None;
             textBoxTask_PMM.Location = new Point(10, 87);
-            textBoxTask_PMM.Margin = new Padding(2, 2, 2, 2);
+            textBoxTask_PMM.Margin = new Padding(2);
             textBoxTask_PMM.Multiline = true;
             textBoxTask_PMM.Name = "textBoxTask_PMM";
             textBoxTask_PMM.ReadOnly = true;
@@ -113,9 +113,9 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             // 
             groupBoxResult_PMM.Controls.Add(textBoxResult_PMM);
             groupBoxResult_PMM.Location = new Point(10, 136);
-            groupBoxResult_PMM.Margin = new Padding(2, 2, 2, 2);
+            groupBoxResult_PMM.Margin = new Padding(2);
             groupBoxResult_PMM.Name = "groupBoxResult_PMM";
-            groupBoxResult_PMM.Padding = new Padding(2, 2, 2, 2);
+            groupBoxResult_PMM.Padding = new Padding(2);
             groupBoxResult_PMM.Size = new Size(448, 176);
             groupBoxResult_PMM.TabIndex = 2;
             groupBoxResult_PMM.TabStop = false;
@@ -126,7 +126,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             textBoxResult_PMM.Dock = DockStyle.Fill;
             textBoxResult_PMM.Font = new Font("Consolas", 10F);
             textBoxResult_PMM.Location = new Point(2, 22);
-            textBoxResult_PMM.Margin = new Padding(2, 2, 2, 2);
+            textBoxResult_PMM.Margin = new Padding(2);
             textBoxResult_PMM.Multiline = true;
             textBoxResult_PMM.Name = "textBoxResult_PMM";
             textBoxResult_PMM.ReadOnly = true;
@@ -138,7 +138,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             // 
             buttonDone_PMM.BackColor = Color.LightGreen;
             buttonDone_PMM.Location = new Point(10, 317);
-            buttonDone_PMM.Margin = new Padding(2, 2, 2, 2);
+            buttonDone_PMM.Margin = new Padding(2);
             buttonDone_PMM.Name = "buttonDone_PMM";
             buttonDone_PMM.Size = new Size(120, 29);
             buttonDone_PMM.TabIndex = 3;
@@ -151,7 +151,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             buttonHelp_PMM.BackColor = Color.LightSkyBlue;
             buttonHelp_PMM.FlatStyle = FlatStyle.Flat;
             buttonHelp_PMM.Location = new Point(600, 317);
-            buttonHelp_PMM.Margin = new Padding(2, 2, 2, 2);
+            buttonHelp_PMM.Margin = new Padding(2);
             buttonHelp_PMM.Name = "buttonHelp_PMM";
             buttonHelp_PMM.Size = new Size(30, 29);
             buttonHelp_PMM.TabIndex = 4;
@@ -170,7 +170,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task1.V20
             Controls.Add(textBoxTask_PMM);
             Controls.Add(groupBoxData_PMM);
             FormBorderStyle = FormBorderStyle.FixedSingle;
-            Margin = new Padding(2, 2, 2, 2);
+            Margin = new Padding(2);
             MaximizeBox = false;
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
