@@ -13,7 +13,7 @@ namespace Tyuiu.PonkratevMM.Sprint6.Task6.V25.Lib
                 string[] words = line.Split(new char[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
                 foreach (string word in words)
                 {
-                    if (word.IndexOf('E') >= 0 || word.IndexOf('e') >= 0)
+                    if (word.IndexOf('E') >= 0)
                     {
                         result.Add(word);
                     }
